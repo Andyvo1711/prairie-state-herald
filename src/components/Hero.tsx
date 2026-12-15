@@ -18,6 +18,7 @@ export default function Hero({ article }: { article: ArticleMeta }) {
           priority
           sizes="(min-width: 1152px) 1152px, 100vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
+          style={{ objectPosition: article.coverPosition }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/45 to-transparent" />
       </div>

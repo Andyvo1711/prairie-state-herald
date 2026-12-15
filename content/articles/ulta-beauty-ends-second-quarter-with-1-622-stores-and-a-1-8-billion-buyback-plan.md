@@ -6,6 +6,7 @@ category: "beauty-wellness"
 date: "2026-08-27"
 coverImage: "https://commons.wikimedia.org/wiki/Special:FilePath/Kecia_Steelman,_President_%26_CEO_of_Ulta_Beauty.jpg?width=1600"
 featured: false
+coverPosition: "50% 24%"
 imageCredit: "Wikimedia Commons/ISP Creative (CC BY-SA 4.0)"
 ---
 

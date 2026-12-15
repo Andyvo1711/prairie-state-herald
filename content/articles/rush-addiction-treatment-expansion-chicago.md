@@ -6,6 +6,7 @@ category: "healthcare"
 date: "2026-05-14"
 coverImage: "https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&w=1200&q=80"
 featured: false
+coverPosition: "50% 8%"
 imageCredit: "Photo: Unsplash"
 ---
 

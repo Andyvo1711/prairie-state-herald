@@ -30,6 +30,7 @@ function readArticleFile(filename: string): {
       coverImage: data.coverImage,
       date: data.date,
       imageCredit: data.imageCredit,
+      coverPosition: data.coverPosition,
       featured: data.featured ?? false,
     },
   };

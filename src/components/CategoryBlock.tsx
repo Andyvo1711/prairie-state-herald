@@ -49,6 +49,7 @@ export default function CategoryBlock({
               fill
               sizes="(min-width: 1024px) 560px, 100vw"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
+              style={{ objectPosition: lead.coverPosition }}
             />
           </div>
           <div className="flex flex-1 flex-col gap-3 p-5">
@@ -81,6 +82,7 @@ export default function CategoryBlock({
                   fill
                   sizes="128px"
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  style={{ objectPosition: article.coverPosition }}
                 />
               </div>
               <div className="min-w-0">

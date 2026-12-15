@@ -76,6 +76,7 @@ export default async function ArticlePage({
             priority
             sizes="(min-width: 768px) 768px, 100vw"
             className="object-cover"
+            style={{ objectPosition: article.coverPosition }}
           />
         </div>
         <figcaption className="mt-2 text-xs text-muted">
