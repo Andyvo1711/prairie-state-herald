@@ -16,6 +16,10 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "storage.ghost.io" },
       { protocol: "https", hostname: "www.chalkbeat.org" },
       { protocol: "https", hostname: "www.rockrivercurrent.com" },
+      { protocol: "https", hostname: "capitolnewsillinois.com" },
+      { protocol: "https", hostname: "ipmnewsroom.org" },
+      { protocol: "https", hostname: "content.presspage.com" },
+      { protocol: "https", hostname: "eu-images.contentstack.com" },
     ],
   },
 };
