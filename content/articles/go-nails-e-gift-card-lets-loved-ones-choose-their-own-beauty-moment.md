@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-lets-loved-ones-choose-their-own-beauty-moment"
 excerpt: "Give the people you care about room to unwind, with a gift built around beauty and self-care for when nothing else seems right."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
 ---

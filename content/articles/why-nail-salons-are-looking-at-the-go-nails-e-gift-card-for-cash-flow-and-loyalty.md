@@ -4,7 +4,7 @@ slug: "why-nail-salons-are-looking-at-the-go-nails-e-gift-card-for-cash-flow-and
 excerpt: "Convenience is only the start. A digital gift card can help a nail salon improve cash flow, keep customers loyal and attract people who have never visited."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
